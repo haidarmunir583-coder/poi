@@ -1,2 +1,5 @@
-# poi
-code create
+<script>
+ ALRET("HELLO WORLD")
+  
+</script>
+</script>
